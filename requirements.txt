@@ -1,0 +1,10 @@
+neo4j==5.14.1
+python-dotenv==1.0.0
+numpy
+python-arango
+nebula5_python==5.2.2
+kuzu
+pandas
+duckdb
+requests
+falkordb
